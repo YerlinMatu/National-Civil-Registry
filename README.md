@@ -115,6 +115,8 @@ El workflow de GitHub Actions ejecuta automáticamente las siguientes etapas en 
 8. Compilación del proyecto.
 
 Workflow: [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)
+<img width="917" height="321" alt="image" src="https://github.com/user-attachments/assets/93be1304-36e0-493a-942e-a9d756b09703" />
+
 
 ## Control de calidad
 
