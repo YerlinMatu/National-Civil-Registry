@@ -1,4 +1,8 @@
-# National Civil Registry API — Servicio de registro electoral
+# National Civil Registry API — Servicio de registro electoral - Actividad U4
+
+<img width="120" height="67" alt="image" src="https://github.com/user-attachments/assets/9ab50188-6712-4a50-ab1f-4dc684d6704a" /><br/>
+Maestría en Arquitectura de Software <br/>
+Hecho por: **Yerlinson Maturana Serna** <br/>
 
 Servicio REST construido con **NestJS** y **TypeScript** para validar y registrar personas dentro de un flujo básico de registro electoral. El proyecto aplica separación por capas, pruebas automatizadas y validación continua mediante GitHub Actions.
 
