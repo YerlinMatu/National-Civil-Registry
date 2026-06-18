@@ -1,5 +1,5 @@
 {
-  "name": "registry",
+  "name": "National-Electoral-Registry",
   "version": "0.0.1",
   "description": "Servicio REST NestJS para registro electoral con pruebas de integración y pipeline CI/CD",
   "author": "Yerlinson Maturana",
